@@ -10,4 +10,5 @@
 - [TROUBLESHOOTING](TROUBLESHOOTING)
 - [architecture](architecture)
 - [configuration](configuration)
+- [dashboard](dashboard)
 - [modules](modules)
